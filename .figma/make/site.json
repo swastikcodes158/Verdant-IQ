@@ -1,0 +1,10 @@
+{
+  "description": "Monitor plant health and manage irrigation efficiently with real-time sensor data, alerts, and predictive insights for smart agriculture and IoT users.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
